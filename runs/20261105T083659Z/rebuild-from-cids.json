@@ -1,8 +1,8 @@
 {
   "run_id": "20261105T083659Z",
   "manifest_sha256": "ae2efe7969fe1bb080553e8c1e05f697f91e25c6f8d5e330aeea67e5607d0e2b",
-  "rebuilt_at": "2026-12-03T10:36:52.985Z",
-  "verifier": "github-actions run 47087756029",
+  "rebuilt_at": "2026-12-09T23:41:56.075Z",
+  "verifier": "github-actions run 48432859851",
   "gateways": [
     "https://ipfs.orbitor.dev",
     "https://dget.top"
@@ -763,7 +763,7 @@
     }
   },
   "bytes_downloaded": 272170566,
-  "seconds": 126,
+  "seconds": 129,
   "failures": 0,
   "all_ok": true
 }
